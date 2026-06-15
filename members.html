@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Board Game Club | Members</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <nav class="top-nav">
+      <div class="container">
+        <a class="tab-link" href="./index.html">Home</a>
+        <a class="tab-link" href="./library.html">Library</a>
+        <a class="tab-link active" href="./members.html">Members</a>
+      </div>
+    </nav>
+
+    <header class="page-header">
+      <div class="container">
+        <h1>Members</h1>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section">
+        <div id="member-list" class="grid member-grid"></div>
+      </section>
+
+      <section class="section">
+        <form id="add-member-form" class="form-grid">
+          <input name="name" placeholder="name" required />
+          <input name="title" placeholder="title" required />
+          <textarea class="full" name="bio" rows="4" placeholder="bio" required></textarea>
+          <input class="full" name="imageFile" type="file" accept="image/*" required />
+          <button class="full" type="submit">Add</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="./members.js"></script>
+  </body>
+</html>

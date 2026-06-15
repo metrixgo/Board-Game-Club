@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Board Game Club | Library</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <nav class="top-nav">
+      <div class="container">
+        <a class="tab-link" href="./index.html">Home</a>
+        <a class="tab-link active" href="./library.html">Library</a>
+        <a class="tab-link" href="./members.html">Members</a>
+      </div>
+    </nav>
+
+    <header class="page-header">
+      <div class="container">
+        <h1>Library</h1>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section">
+        <div class="controls">
+          <input id="search-input" type="search" placeholder="search" />
+          <select id="genre-filter">
+            <option value="">genre</option>
+          </select>
+          <select id="sort-by">
+            <option value="title">Title</option>
+            <option value="complexity">Complexity</option>
+            <option value="time">Time</option>
+            <option value="players">Players</option>
+          </select>
+          <select id="sort-direction">
+            <option value="asc">Ascending</option>
+            <option value="desc">Descending</option>
+          </select>
+        </div>
+      </section>
+
+      <section id="library-view" class="section">
+        <div id="game-list" class="grid game-grid"></div>
+      </section>
+
+      <section id="detail-view" class="section block hidden">
+        <button id="back-button" type="button">Back</button>
+        <div id="game-detail"></div>
+      </section>
+
+      <section class="section">
+        <form id="add-game-form" class="form-grid">
+          <input name="title" placeholder="title" required />
+          <input name="genre" placeholder="genre" required />
+          <input name="shortDescription" placeholder="short description" required />
+          <input name="playTimeMinutes" type="number" min="1" placeholder="play time" required />
+          <input name="complexity" type="number" min="1" max="5" step="0.1" placeholder="complexity" required />
+          <input name="minPlayers" type="number" min="1" placeholder="min players" required />
+          <input name="maxPlayers" type="number" min="1" placeholder="max players" required />
+          <textarea class="full" name="longDescription" rows="4" placeholder="long description" required></textarea>
+          <input class="full" name="imageFile" type="file" accept="image/*" required />
+          <button class="full" type="submit">Add</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="./library.js"></script>
+  </body>
+</html>
